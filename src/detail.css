@@ -1,0 +1,11 @@
+.info{
+    text-align: center;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 100%; /* Makes sure the container takes full width */
+    padding: 20px 0; /* Optional: spacing around the card */
+}
